@@ -1,0 +1,276 @@
+body{
+      font-family: "Baloo 2", sans-serif;
+     margin: 0;
+     background-color: black;
+      color: white;
+      overflow: hidden;
+}
+.main{
+    display: flex;
+    height: 100vh;
+    margin-top: 0.5rem;
+}
+.sidebar{
+    background-color: black;
+    width: 48vh;
+    border-radius: 1rem;
+    margin-right: 0.5rem;
+    margin-left: 0.3rem;
+}
+.main-container{
+    background-color: rgb(46, 45, 45);
+    flex: 1;
+    border-radius: 1rem;
+    overflow: auto;
+    
+}
+.music-player{
+    background-color: black;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 60px;
+}
+a{
+  text-decoration: none;
+  color: white;
+}
+.nav
+{
+    background-color: rgb(57, 55, 55);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 15px;
+    border-radius: 1rem;
+    padding: 0.5rem 0.75rem;
+}
+.nav-option{
+    line-height: 40px;
+     opacity: 0.75;
+     padding: 0.5rem 0.75rem;
+}
+.nav-option:hover{
+    opacity: 1;
+}
+.nav-option i{
+    font-size: 1.25rem;
+}
+.nav-option a{
+    font-size: 1rem;  
+margin-left: 1rem;    
+}
+
+.library{
+background-color: rgb(57, 55, 55) ;
+height: 100%;
+border-radius: 1rem;
+margin-top: 0.50rem;
+}
+.option{
+border-radius: 1rem;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0.25rem;
+}
+.lib-option img{
+    width: 1.25rem;
+    height: 1.25rem;
+}
+.lib-option a{
+    margin-right: 10px;
+}
+.icon{
+    font-size: 1rem;
+    display: flex;
+}
+.icon i{
+    opacity: 0.75;
+    margin-left: 1.25rem;
+    padding: 10px;
+}
+.icon i:hover{
+    opacity: 1;
+}
+.box{
+    background-color: #232323;
+    height:8rem;
+    border-radius: 1rem;
+margin: 0.5rem 0.5rem 0;
+padding: 0.75rem 1rem ;
+}
+.box1{
+    font-size: 1rem;
+    font-weight: 700;
+}
+.box2{
+    font-size: 0.90rem;
+    opacity: 0.90;
+}
+.btn{
+    background-color: #ffffff;
+    border: none;
+    border-radius: 100px;
+    padding:10px 15px ;
+    font-weight: 700;
+}
+.nav-item1{
+    background-color: #000;
+    color: #fff;
+}
+.stiky-nav{
+    position: sticky;
+    top: 0;
+    background-color: #121212;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0.70rem 0.5rem 0.70rem;
+    z-index: 10;
+}
+.stiky-nav-icon{
+    margin-left: 0.75rem;
+}
+.stiky-nav-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 40px;
+}
+.nav-item{
+    margin-right: 2rem;
+}
+
+@media(max-width:1000px){
+    .hide{
+        display: none;
+    }
+}
+
+.card{
+    background-color:#232323;
+    width: 150px;
+    border-radius: 0.50rem;
+    padding: 1rem;
+    margin: 10px 20px;
+}
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.card-img{
+    width: 100%;
+    border-radius: 0.50rem;
+
+}
+.card-text{
+    font-size: 1.20rem;
+}
+.card-info{
+    font-size: 0.90rem;
+    opacity: 0.75;   
+}
+.futter{
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.line{
+border-top: solid 1px white;
+    opacity: 0.4;
+    width: 95%;
+    height: 45%;
+}
+
+.music-player{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.album{
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.album-img{
+    height: 58px;
+    margin: 10px 30px;
+}
+.wich-song{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.icon-nandu i{
+    color: white;
+    margin:20px 20px
+}
+
+.player{
+    width: 50%;
+    background-color: rgb(102, 91, 93);
+}
+.player-controler{
+   width: 25%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.icons-much{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.icons-much i{
+    color: white;
+}
+
+
+
+
+
+
+
+.player-controler-icon{
+    width: 1rem;
+    margin-left:2rem;
+    opacity: 0.5;
+}
+.player-controler-icon:hover{
+    opacity: 1;
+}
+.player-controle{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.playback-bar{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.progres-bar{
+    width: 70%;
+    appearance: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+.progres-bar::-webkit-slider-runnable-track{
+    background-color: #fff;
+    border-radius: 100pc;
+    height: 0.2rem;
+}
+.progres-bar::-webkit-slider-thumb{
+    appearance: none;
+    height: 1rem;
+    width: 1rem;
+    background-color: green;
+    border-radius: 50%;
+    margin-top: -5px;
+}
